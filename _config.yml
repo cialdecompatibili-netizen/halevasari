@@ -1,17 +1,17 @@
 related_posts: 3
-title: Maison Aurelia
+title: "Hale & Vasari"
 baseurl: "/halevasari"
 url: "https://cialdecompatibili-netizen.github.io"
 email: ""
-description: "Maison Aurelia: candele e profumi per ambiente di lusso. Set regalo, diffusori, candele in cera di soia, spray e accessori."
-footer_text: "&copy; 2026 Maison Aurelia"
+description: "Hale & Vasari: profumi e makeup di lusso, ispirati a New York e nati in Italia. Eau de parfum, parfum, set regalo, labbra, occhi e viso."
+footer_text: "&copy; 2026 Hale &amp; Vasari"
 minimal_mistakes_skin: default
 search: true
 
 # SEO globale
 author:
-  name: "Maison Aurelia"
-  bio: "Candele e profumi per ambiente di lusso."
+  name: "Hale & Vasari"
+  bio: "Profumi e makeup di lusso. New York, nato in Italia."
   links:
     - label: "Scrivici"
       icon: "fas fa-fw fa-envelope"
