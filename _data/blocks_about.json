@@ -1,0 +1,8 @@
+[
+  {
+    "id": "main",
+    "nome": "Contenuto",
+    "enabled": true,
+    "html": "<p>Maison Aurelia &egrave; un marchio di candele e profumi per ambiente di lusso: candele in cera di soia, diffusori, spray e set regalo.</p><h2>Le categorie</h2><ul><li><a href=\"__BASEURL__/negozio/categoria/set-regalo/\">Set regalo</a></li><li><a href=\"__BASEURL__/negozio/categoria/diffusori-ambiente/\">Profumi per ambiente</a></li><li><a href=\"__BASEURL__/negozio/categoria/candele-lusso/\">Candele di lusso</a></li><li><a href=\"__BASEURL__/negozio/categoria/candele-mini/\">Mini e da viaggio</a></li><li><a href=\"__BASEURL__/negozio/categoria/spray-ambiente/\">Spray ambiente</a></li><li><a href=\"__BASEURL__/negozio/categoria/accessori/\">Accessori</a></li></ul><p>Scegli dal negozio o scrivici dalla pagina Contatti.</p>"
+  }
+]

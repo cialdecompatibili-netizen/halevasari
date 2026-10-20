@@ -1,0 +1,253 @@
+{
+  "_nota": "MAISON AURELIA (candele e profumi per ambiente di lusso, DEMO). Catalogo piatto, categorie in ordine di profitto. Prezzi in centesimi. Fonte UNICA di /negozio/ e delle pagine prodotto. L'id \"categoria\" e' riservato. Testi e dati di esempio: da verificare prima della vendita.",
+  "categorie": [
+    {
+      "id": "set-regalo",
+      "nome": "Set regalo",
+      "icona": ""
+    },
+    {
+      "id": "diffusori-ambiente",
+      "nome": "Profumi per ambiente",
+      "icona": ""
+    },
+    {
+      "id": "candele-lusso",
+      "nome": "Candele di lusso",
+      "icona": ""
+    },
+    {
+      "id": "candele-mini",
+      "nome": "Mini e da viaggio",
+      "icona": ""
+    },
+    {
+      "id": "spray-ambiente",
+      "nome": "Spray ambiente",
+      "icona": ""
+    },
+    {
+      "id": "accessori",
+      "nome": "Accessori",
+      "icona": ""
+    }
+  ],
+  "prodotti": [
+    {
+      "id": "set-collezione",
+      "nome": "Set Collezione",
+      "descrizione": "Candela grande, diffusore e spegnicandela in una confezione regalo.",
+      "descrizione_completa": "Il regalo completo.\nContiene la Candela Grande Ambra Nera (600 g), il Diffusore Ambra Nera (200 ml) e lo Spegnicandela in Ottone.\nCostano meno presi insieme che uno per uno.",
+      "categoria": "set-regalo",
+      "icona": "✦",
+      "tipo": "fisico",
+      "prezzo_centesimi": 22000,
+      "immagine": "assets/img/prodotti/set-collezione.svg",
+      "visibile": true
+    },
+    {
+      "id": "set-casa",
+      "nome": "Set Casa",
+      "descrizione": "Una candela e un diffusore, nella stessa fragranza.",
+      "descrizione_completa": "Un regalo che profuma la casa in due modi.\nContiene la Candela Ambra Nera (220 g) e il Diffusore Ambra Nera (100 ml).",
+      "categoria": "set-regalo",
+      "icona": "✦",
+      "tipo": "fisico",
+      "prezzo_centesimi": 10900,
+      "immagine": "assets/img/prodotti/set-casa.svg",
+      "visibile": true
+    },
+    {
+      "id": "set-trio-mini",
+      "nome": "Set Trio Mini",
+      "descrizione": "Tre fragranze in formato piccolo, per scegliere la preferita.",
+      "descrizione_completa": "Il modo migliore per conoscere la collezione.\nContiene tre mini candele (70 g): Ambra Nera, Fico Dorato e Legno Notte.",
+      "categoria": "set-regalo",
+      "icona": "✦",
+      "tipo": "fisico",
+      "prezzo_centesimi": 6200,
+      "immagine": "assets/img/prodotti/set-trio-mini.svg",
+      "visibile": true
+    },
+    {
+      "id": "diffusore-ambra-nera-200",
+      "nome": "Diffusore Ambra Nera",
+      "descrizione": "Profumo continuo per settimane, con bastoncini in rattan.",
+      "descrizione_completa": "Un diffusore a bastoncini che profuma per oltre due mesi, senza fiamma.\nUso: inserire i bastoncini nel flacone e girarli ogni tanto.",
+      "categoria": "diffusori-ambiente",
+      "icona": "✦",
+      "tipo": "fisico",
+      "prezzo_centesimi": 7800,
+      "immagine": "assets/img/prodotti/diffusore-ambra-nera-200.svg",
+      "visibile": true
+    },
+    {
+      "id": "diffusore-fico-dorato-100",
+      "nome": "Diffusore Fico Dorato",
+      "descrizione": "La fragranza fresca e verde del fico, in formato piccolo.",
+      "descrizione_completa": "Perfetto per uno studio o un bagno.\nUso: inserire i bastoncini nel flacone.",
+      "categoria": "diffusori-ambiente",
+      "icona": "✦",
+      "tipo": "fisico",
+      "prezzo_centesimi": 5200,
+      "immagine": "assets/img/prodotti/diffusore-fico-dorato-100.svg",
+      "visibile": true
+    },
+    {
+      "id": "ricarica-diffusore",
+      "nome": "Ricarica Diffusore",
+      "descrizione": "La ricarica per non buttare il flacone: scegli la tua fragranza.",
+      "descrizione_completa": "Una ricarica per il diffusore da 200 ml.\nRiduce i rifiuti e costa meno.",
+      "categoria": "diffusori-ambiente",
+      "icona": "✦",
+      "tipo": "fisico",
+      "prezzo_centesimi": 3800,
+      "immagine": "assets/img/prodotti/ricarica-diffusore.svg",
+      "visibile": true
+    },
+    {
+      "id": "candela-ambra-nera",
+      "nome": "Candela Ambra Nera",
+      "descrizione": "Ambra, vaniglia e una nota scura e avvolgente.",
+      "descrizione_completa": "La fragranza simbolo della casa.\nCera di soia, stoppino in cotone, circa 50 ore di combustione.\nUso: la prima volta lasciarla accesa finche' la cera si scioglie su tutta la superficie.",
+      "categoria": "candele-lusso",
+      "icona": "✦",
+      "tipo": "fisico",
+      "prezzo_centesimi": 6800,
+      "immagine": "assets/img/prodotti/candela-ambra-nera.svg",
+      "visibile": true
+    },
+    {
+      "id": "candela-fico-dorato",
+      "nome": "Candela Fico Dorato",
+      "descrizione": "Fico, foglia verde e un tocco di cedro.",
+      "descrizione_completa": "Una fragranza fresca e luminosa.\nCera di soia, stoppino in cotone, circa 50 ore di combustione.",
+      "categoria": "candele-lusso",
+      "icona": "✦",
+      "tipo": "fisico",
+      "prezzo_centesimi": 6800,
+      "immagine": "assets/img/prodotti/candela-fico-dorato.svg",
+      "visibile": true
+    },
+    {
+      "id": "candela-legno-notte",
+      "nome": "Candela Legno Notte",
+      "descrizione": "Sandalo, tabacco dolce e legno scuro.",
+      "descrizione_completa": "La piu' intensa della collezione.\nCera di soia, stoppino in cotone, circa 50 ore di combustione.",
+      "categoria": "candele-lusso",
+      "icona": "✦",
+      "tipo": "fisico",
+      "prezzo_centesimi": 7800,
+      "immagine": "assets/img/prodotti/candela-legno-notte.svg",
+      "visibile": true
+    },
+    {
+      "id": "candela-grande-ambra-nera",
+      "nome": "Candela Grande Ambra Nera",
+      "descrizione": "Tre stoppini e oltre 100 ore: la candela da centro tavola.",
+      "descrizione_completa": "Il formato grande della fragranza Ambra Nera.\nCera di soia, tre stoppini in cotone, oltre 100 ore di combustione.",
+      "categoria": "candele-lusso",
+      "icona": "✦",
+      "tipo": "fisico",
+      "prezzo_centesimi": 12900,
+      "immagine": "assets/img/prodotti/candela-grande-ambra-nera.svg",
+      "visibile": true
+    },
+    {
+      "id": "mini-ambra-nera",
+      "nome": "Mini Ambra Nera",
+      "descrizione": "La fragranza simbolo in formato piccolo.",
+      "descrizione_completa": "Circa 15 ore di combustione.\nIdeale come prova o da portare in viaggio.",
+      "categoria": "candele-mini",
+      "icona": "✦",
+      "tipo": "fisico",
+      "prezzo_centesimi": 2400,
+      "immagine": "assets/img/prodotti/mini-ambra-nera.svg",
+      "visibile": true
+    },
+    {
+      "id": "mini-fico-dorato",
+      "nome": "Mini Fico Dorato",
+      "descrizione": "Fico e cedro in formato piccolo.",
+      "descrizione_completa": "Circa 15 ore di combustione.",
+      "categoria": "candele-mini",
+      "icona": "✦",
+      "tipo": "fisico",
+      "prezzo_centesimi": 2400,
+      "immagine": "assets/img/prodotti/mini-fico-dorato.svg",
+      "visibile": true
+    },
+    {
+      "id": "mini-legno-notte",
+      "nome": "Mini Legno Notte",
+      "descrizione": "Sandalo e tabacco in formato piccolo.",
+      "descrizione_completa": "Circa 15 ore di combustione.",
+      "categoria": "candele-mini",
+      "icona": "✦",
+      "tipo": "fisico",
+      "prezzo_centesimi": 2400,
+      "immagine": "assets/img/prodotti/mini-legno-notte.svg",
+      "visibile": true
+    },
+    {
+      "id": "spray-ambra-nera",
+      "nome": "Spray Ambra Nera",
+      "descrizione": "Un velo di fragranza su stanze, cuscini e tende.",
+      "descrizione_completa": "Uso: spruzzare a distanza, mai direttamente su tessuti delicati.",
+      "categoria": "spray-ambiente",
+      "icona": "✦",
+      "tipo": "fisico",
+      "prezzo_centesimi": 3200,
+      "immagine": "assets/img/prodotti/spray-ambra-nera.svg",
+      "visibile": true
+    },
+    {
+      "id": "spray-fico-dorato",
+      "nome": "Spray Fico Dorato",
+      "descrizione": "La freschezza del fico in un attimo.",
+      "descrizione_completa": "Uso: spruzzare a distanza nell'ambiente.",
+      "categoria": "spray-ambiente",
+      "icona": "✦",
+      "tipo": "fisico",
+      "prezzo_centesimi": 3200,
+      "immagine": "assets/img/prodotti/spray-fico-dorato.svg",
+      "visibile": true
+    },
+    {
+      "id": "spegnicandela-ottone",
+      "nome": "Spegnicandela in Ottone",
+      "descrizione": "Spegne la fiamma senza fumo e senza far schizzare la cera.",
+      "descrizione_completa": "Un accessorio che dura nel tempo.\nUso: coprire delicatamente la fiamma.",
+      "categoria": "accessori",
+      "icona": "✦",
+      "tipo": "fisico",
+      "prezzo_centesimi": 3400,
+      "immagine": "assets/img/prodotti/spegnicandela-ottone.svg",
+      "visibile": true
+    },
+    {
+      "id": "forbicine-stoppino",
+      "nome": "Forbicine per Stoppino",
+      "descrizione": "Per tenere lo stoppino a 5 mm e far bruciare la candela meglio.",
+      "descrizione_completa": "Tagliare lo stoppino a circa 5 mm prima di ogni accensione allunga la vita della candela.",
+      "categoria": "accessori",
+      "icona": "✦",
+      "tipo": "fisico",
+      "prezzo_centesimi": 2800,
+      "immagine": "assets/img/prodotti/forbicine-stoppino.svg",
+      "visibile": true
+    },
+    {
+      "id": "coperchio-ottone",
+      "nome": "Coperchio in Ottone",
+      "descrizione": "Protegge la candela dalla polvere e conserva il profumo.",
+      "descrizione_completa": "Si adatta ai vasetti da 220 g.",
+      "categoria": "accessori",
+      "icona": "✦",
+      "tipo": "fisico",
+      "prezzo_centesimi": 4200,
+      "immagine": "assets/img/prodotti/coperchio-ottone.svg",
+      "visibile": true
+    }
+  ]
+}
